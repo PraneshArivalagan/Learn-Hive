@@ -1,0 +1,312 @@
+:root {
+    --primary-color: #4e73df;
+    --secondary-color: #f8f9fc;
+    --accent-color: #2e59d9;
+    --text-dark: #5a5c69;
+    --text-light: #858796;
+  }
+  
+  /* body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  } */
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: var(--text-dark);
+  }
+  
+
+  .hero-section {
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1470&q=80') center center / cover no-repeat;
+    padding: 100px 0;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  /* Dark overlay on background image */
+  .hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Adjust darkness here */
+    z-index: 1;
+  }
+  
+  /* Content stays on top */
+  .hero-section .container {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.05); /* Very light transparent white */
+    border-radius: 16px;
+    padding: 3rem;
+  }
+  
+  /* Optional: style buttons */
+  .hero-section .btn {
+    min-width: 200px;
+  }
+  
+  /* .hero-section {
+    background: linear-gradient(135deg, rgba(78, 115, 223, 0.9) 0%, rgba(34, 74, 190, 0.9) 100%),
+                url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 6rem 0;
+    margin-bottom: 3rem;
+  } */
+
+  .navbar {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+    border-radius: 0 0 1rem 1rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+    color: #0d6efd !important;
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-nav .nav-link {
+    font-weight: 500;
+    color: #333;
+    margin-right: 1rem;
+    transition: color 0.3s;
+  }
+  
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    color: #0d6efd;
+  }
+  
+  .auth-buttons a {
+    min-width: 100px;
+    font-weight: 500;
+    border-radius: 8px;
+  }
+  
+  .auth-buttons .btn {
+    padding: 0.5rem 1rem;
+  }
+  
+  
+  .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+  }
+  
+  .btn-outline-light {
+    transition: all 0.3s;
+  }
+  
+  .btn-outline-light:hover {
+    color: var(--primary-color);
+    background-color: white;
+    transform: translateY(-2px);
+  }
+  
+  .auth-buttons .btn {
+    margin: 0 0.5rem;
+    min-width: 120px;
+  }
+  
+  .hero-cta {
+    animation-delay: 0.5s;
+  }
+  
+  .wave-divider {
+    position: relative;
+    height: 100px;
+    overflow: hidden;
+  }
+  
+  .wave-divider svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .feature-card, .course-card {
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .feature-card:hover,
+  .course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Icon Styling */
+  .feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+  }
+  
+  /* Button Styling */
+  .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    font-weight: 500;
+    transition: all 0.3s;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+  }
+  
+  .btn-outline-light:hover {
+    color: var(--primary-color) !important;
+    background-color: white;
+    transform: translateY(-2px);
+  }
+  
+  .course-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 2;
+  }
+  
+  .stats-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+  }
+  
+  .stats-label {
+    font-size: 1rem;
+    color: var(--text-light);
+  }
+  
+  /* ===== FIX FOR CALL TO ACTION SECTION ===== */
+.bg-primary {
+  background-color: #007bff !important; /* or your brand primary color */
+  color: white;
+}
+
+.bg-primary .container {
+  background-color: transparent !important;
+  opacity: 1 !important;
+  color: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+/* Ensure all text inside is white */
+.bg-primary h2,
+.bg-primary p,
+.bg-primary a,
+.bg-primary .btn {
+  color: rgb(255, 255, 255) !important;
+}
+
+/* Custom CTA Button Styles */
+.cta-section .btn-signup {
+  background-color: #0d6efd;
+  color: #0d6efd; /* Bootstrap primary or your brand color */
+  border: 2px solid #ffffff;
+  transition: all 0.3s ease;
+}
+
+.cta-section .btn-signup:hover {
+  background-color: #000000; /* Primary on hover */
+  color: #ffffff;
+  border-color: #0d6efd;
+}
+
+.cta-section .btn-login {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  transition: all 0.3s ease;
+}
+
+.cta-section .btn-login:hover {
+  background-color: #000000;
+  color: #0d6efd; /* Primary text on hover */
+  border-color: #ffffff;
+}
+
+
+
+/* ===== FIX FOR FOOTER SECTION ===== */
+.footer {
+  background-color: #1e2a35 !important; /* dark footer background */
+  color: white !important;
+  padding: 2rem 0;
+}
+
+.footer .container {
+  background-color: transparent !important;
+  color: white !important;
+}
+
+.footer h4,
+.footer p,
+.footer a {
+  color: white !important;
+}
+
+.footer .form-control {
+  background-color: transparent !important;
+  color: white !important;
+  border-color: #ccc !important;
+}
+
+.footer .form-control::placeholder {
+  color: #ccc;
+}
+
+.footer .btn-outline-light {
+  color: white !important;
+  border-color: white !important;
+}
+
+.footer .btn-outline-light:hover {
+  background-color: white !important;
+  color: #1e2a35 !important;
+}
+
+  
+  input[type=\"email\"]::placeholder {
+    color: var(--text-light);
+  }
+  
+  /* Miscellaneous */
+  .lead {
+    font-weight: 400;
+  }
+  
+  .animate__animated {
+    /* fallback just in case JS animation logic isn't run */
+    opacity: 1 !important;
+  }

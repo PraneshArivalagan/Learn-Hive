@@ -1,0 +1,4 @@
+- [x] Install frontend dependencies: cd learning-management-system && npm install
+- [x] Install backend dependencies: cd learning-management-system/backend && pip install flask flask-sqlalchemy flask-cors PyJWT g4f fpdf gpt4all spacy
+- [x] Run backend: cd learning-management-system/backend && python app.py
+- [x] Run frontend: cd learning-management-system && npm start

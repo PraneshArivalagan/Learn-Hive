@@ -1,0 +1,36 @@
+.chatbot-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    max-width: 320px;
+  }
+  
+  .chatbot-container .card {
+    border-radius: 10px;
+  }
+  
+  .chatbot-container .card-header {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .chatbot-container .chat-messages .bg-primary {
+    background-color: #007bff !important;
+  }
+  
+  .chatbot-container .chat-messages .bg-light {
+    background-color: #f8f9fa;
+  }
+  
+  .chatbot-container .chat-messages .border {
+    border: 1px solid #ddd;
+  }
+  
+  .chatbot-container .card-footer {
+    padding: 8px 10px;
+    background-color: #f8f9fa;
+    border-top: 1px solid #ddd;
+  }
+  

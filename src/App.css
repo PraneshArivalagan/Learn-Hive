@@ -28,6 +28,27 @@
   color: #61dafb;
 }
 
+/* Progress Bar Container */
+.progress-container {
+  margin-bottom: 1rem;
+}
+
+/* Progress Bar */
+.progress {
+  height: 10px;
+  background-color: #f3f3f3;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* Progress Bar Fill */
+.progress-bar {
+  height: 100%;
+  background-color: #007bff; /* Bootstrap's primary color */
+  transition: width 0.5s ease; /* Smooth transition */
+}
+
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
